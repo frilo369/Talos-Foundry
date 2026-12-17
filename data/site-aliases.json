@@ -1,0 +1,19 @@
+{
+    "cuprium_ore": "copper_ore",
+    "cuprium": "copper_nugget",
+    "xiragen": "gas_xiranite",
+    "separator_core": "filter_core",
+    "inergen": "gas_inert",
+    "precipitation_acid": "liquid_acid",
+    "heavy_xiranite": "xiranite_enr_powder",
+    "pyrrolite_cmpt": "copper_enr2_cmpt",
+    "cuprium_cmpt": "copper_cmpt",
+    "pyrrolite_enr_cmpt": "equip_script_4_3",
+    "hetonite_cmpt": "copper_enr_cmpt",
+    "sewage": "liquid_sewage",
+    "aquagen": "gas_water",
+    "hetonite": "copper_enr",
+    "xircon": "xiranite_poly",
+    "cuprium_canister": "copper_jar",
+    "pyrrolite": "copper_enr2"
+}

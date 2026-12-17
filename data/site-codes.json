@@ -1,0 +1,1444 @@
+[
+  {
+    "name": "Valley reserves",
+    "server": "Americas/Europe",
+    "author": "Icy Veins",
+    "source": "https://www.icy-veins.com/arknights-endfield/news/arknights-endfield-valley-iv-future-proof-factory-blueprint-codes/",
+    "parts": {
+      "map01_lv001": [
+        "EFO012I403O21O8AeIOo",
+        "EFO0172UoOi7ui554O0Ai",
+        "EFO01A5i327Ao7E69ieO",
+        "EFO01U4A8EeUIeOEi7Oa8",
+        "EFO01iOeu4Ui8U2ee72U4"
+      ],
+      "map01_lv005": [
+        "EFO01893iaI8UI12oUi73",
+        "EFO011ea2A91O9U2634O7"
+      ],
+      "map01_lv007": [
+        "EFO01893iaI8UI12oUi73",
+        "EFO011ea2A91O9U2634O7"
+      ],
+      "map01_lv002": [
+        "EFO01eE7I5Ae3A48oAi8",
+        "EFO010U95e1021i1OE179"
+      ]
+    },
+    "note": "Level 11 · max buses and mines. Stock batteries. Hub buses north/east. Start NE, then adjacent with Ferrium unloaders off, NW, below NW, SW. Add outer pylons at Park and Plateau. Camp B goes NW.",
+    "outputs": {
+      "item_bottled_rec_hp_3": 18,
+      "item_proc_battery_3": 18
+    }
+  },
+  {
+    "name": "Valley reserves",
+    "server": "Asia",
+    "author": "Icy Veins",
+    "source": "https://www.icy-veins.com/arknights-endfield/news/arknights-endfield-valley-iv-future-proof-factory-blueprint-codes/",
+    "parts": {
+      "map01_lv001": [
+        "EFO01u8U45aI2e0e5AIOU",
+        "EFO01u8U45aI2e0e9A9OU",
+        "EFO019aEuIi635e6U5OI2",
+        "EFO01iUIa0Ee132aa72U4",
+        "EFO012O9Aio4Ua8aoeIOo"
+      ],
+      "map01_lv005": [
+        "EFO013o7241uEiau20i79",
+        "EFO013o7241uEiau80i7u"
+      ],
+      "map01_lv007": [
+        "EFO013o7241uEiau20i79",
+        "EFO013o7241uEiau80i7u"
+      ],
+      "map01_lv002": [
+        "EFO013o7241uEia990179",
+        "EFO01I3A5O0o479a75308"
+      ]
+    },
+    "note": "Level 11 · max buses and mines. Stock batteries. Hub buses north/east. Start NE, then adjacent with Ferrium unloaders off, NW, below NW, SW. Add outer pylons at Park and Plateau. Camp B goes NW.",
+    "outputs": {
+      "item_bottled_rec_hp_3": 18,
+      "item_proc_battery_3": 18
+    }
+  },
+  {
+    "name": "Valley trade loop",
+    "server": "Americas/Europe",
+    "author": "Mobalytics",
+    "source": "https://mobalytics.gg/arknights-endfield/bases/blueprints",
+    "parts": {
+      "map01_lv001": [
+        "EFO01iOe7u5E0O2472U4",
+        "EFO01Iao8U10Oa905o08",
+        "EFO01a7094eU37A7oe5e",
+        "EFO01893ui06291oUi73",
+        "EFO010U9657AuUiiE179",
+        "EFO011ea02i78eU134O7"
+      ],
+      "map01_lv005": [
+        "EFO019A61OUiIAeI5uI2"
+      ],
+      "map01_lv002": [
+        "EFO019A61OUiIAeI5uI2"
+      ],
+      "map01_lv007": [
+        "EFO019A61OUiIAeI5uI2"
+      ]
+    },
+    "note": "Level 11 · all mineral beds and four buses per outpost. Hub columns from left to right, top then bottom. Repeat the same outpost at all three sites.",
+    "outputs": {
+      "item_bottled_rec_hp_3": 18,
+      "item_proc_battery_3": 18
+    }
+  },
+  {
+    "name": "LC Valley Battery · starter",
+    "server": "Americas/Europe",
+    "author": "Mobalytics",
+    "source": "https://mobalytics.gg/arknights-endfield/bases/blueprints",
+    "parts": {
+      "module": [
+        "EFO01u1Ioa2oue0a6AoOU"
+      ]
+    },
+    "note": "Check the guide for connections and unlocks.",
+    "outputs": {}
+  },
+  {
+    "name": "LC Valley Battery · efficient",
+    "server": "Americas/Europe",
+    "author": "Mobalytics",
+    "source": "https://mobalytics.gg/arknights-endfield/bases/blueprints",
+    "parts": {
+      "module": [
+        "EFO01893u6Ou8A126UI73"
+      ]
+    },
+    "note": "Check the guide for connections and unlocks.",
+    "outputs": {}
+  },
+  {
+    "name": "LC Valley Battery + Thermal Banks",
+    "server": "Americas/Europe",
+    "author": "Mobalytics",
+    "source": "https://mobalytics.gg/arknights-endfield/bases/blueprints",
+    "parts": {
+      "module": [
+        "EFO01O3E2ue2O6I3E9oe4"
+      ]
+    },
+    "note": "Check the guide for connections and unlocks.",
+    "outputs": {}
+  },
+  {
+    "name": "Ferrium Component",
+    "server": "Americas/Europe",
+    "author": "Mobalytics",
+    "source": "https://mobalytics.gg/arknights-endfield/bases/blueprints",
+    "parts": {
+      "module": [
+        "EFO0172UA40A7I558O0Ai"
+      ]
+    },
+    "note": "Check the guide for connections and unlocks.",
+    "outputs": {}
+  },
+  {
+    "name": "Early production kit",
+    "server": "Americas/Europe",
+    "author": "Mobalytics",
+    "source": "https://mobalytics.gg/arknights-endfield/bases/blueprints",
+    "parts": {
+      "module": [
+        "EFO0136uI1EI3iauU0579"
+      ]
+    },
+    "note": "Check the guide for connections and unlocks.",
+    "outputs": {}
+  },
+  {
+    "name": "Seed loop",
+    "server": "Americas/Europe",
+    "author": "Mobalytics",
+    "source": "https://mobalytics.gg/arknights-endfield/bases/blueprints",
+    "parts": {
+      "module": [
+        "EFO0172UA40A7I55O0Ai"
+      ]
+    },
+    "note": "Check the guide for connections and unlocks.",
+    "outputs": {}
+  },
+  {
+    "name": "Buck Capsule B",
+    "server": "Americas/Europe",
+    "author": "Mobalytics",
+    "source": "https://mobalytics.gg/arknights-endfield/bases/blueprints",
+    "parts": {
+      "module": [
+        "EFO01Iao8048I79725o08"
+      ]
+    },
+    "note": "Check the guide for connections and unlocks.",
+    "outputs": {}
+  },
+  {
+    "name": "SC Valley Battery",
+    "server": "Americas/Europe",
+    "author": "Mobalytics",
+    "source": "https://mobalytics.gg/arknights-endfield/bases/blueprints",
+    "parts": {
+      "module": [
+        "EFO0136uI1EI3iauI0579"
+      ]
+    },
+    "note": "Check the guide for connections and unlocks.",
+    "outputs": {}
+  },
+  {
+    "name": "Thermal Bank",
+    "server": "Americas/Europe",
+    "author": "Mobalytics",
+    "source": "https://mobalytics.gg/arknights-endfield/bases/blueprints",
+    "parts": {
+      "module": [
+        "EFO019A61i3195eA85uI2"
+      ]
+    },
+    "note": "Check the guide for connections and unlocks.",
+    "outputs": {}
+  },
+  {
+    "name": "Cryston Component",
+    "server": "Americas/Europe",
+    "author": "Mobalytics",
+    "source": "https://mobalytics.gg/arknights-endfield/bases/blueprints",
+    "parts": {
+      "module": [
+        "EFO01u1Ioa2oue0a0AoOU"
+      ]
+    },
+    "note": "Check the guide for connections and unlocks.",
+    "outputs": {}
+  },
+  {
+    "name": "Buck Capsule A",
+    "server": "Americas/Europe",
+    "author": "Mobalytics",
+    "source": "https://mobalytics.gg/arknights-endfield/bases/blueprints",
+    "parts": {
+      "module": [
+        "EFO01Iao8048I797o5o08"
+      ]
+    },
+    "note": "Check the guide for connections and unlocks.",
+    "outputs": {
+      "item_bottled_rec_hp_3": 6
+    }
+  },
+  {
+    "name": "Ferrium refining",
+    "server": "Americas/Europe",
+    "author": "Mobalytics",
+    "source": "https://mobalytics.gg/arknights-endfield/bases/blueprints",
+    "parts": {
+      "module": [
+        "EFO01u1I699e210e4AoOU"
+      ]
+    },
+    "note": "Check the guide for connections and unlocks.",
+    "outputs": {}
+  },
+  {
+    "name": "Buck Capsule C",
+    "server": "Americas/Europe",
+    "author": "Mobalytics",
+    "source": "https://mobalytics.gg/arknights-endfield/bases/blueprints",
+    "parts": {
+      "module": [
+        "EFO01U4Ai59iUoOa7Oa8"
+      ]
+    },
+    "note": "Early healing line.",
+    "outputs": {}
+  },
+  {
+    "name": "Wuling · syringe and battery network",
+    "server": "Americas/Europe",
+    "author": "AramisFR via Icy Veins",
+    "source": "https://www.icy-veins.com/arknights-endfield/news/best-1-1-aic-factory-blueprints-for-arknights-endfield/",
+    "parts": {
+      "map02_lv001": [
+        "EFO01a709U3EaEA93ou5e",
+        "EFO016i1aeo565711Oa3e"
+      ],
+      "map02_lv002": [
+        "EFO01O3E2uU9O9I3I9oe4",
+        "EFO01O3E2uU9O9I3u9oe4",
+        "EFO014o5O8ea4a37AE71A"
+      ]
+    },
+    "note": "Version 1.1 · make Xiranite at the outpost to supply the city. Also produces just under six Yazhen Syringes A per minute.",
+    "outputs": {
+      "item_proc_battery_5": 12
+    }
+  },
+  {
+    "name": "Valley compact industry",
+    "server": "Asia",
+    "author": "キス",
+    "source": "https://gameheads.gg/en/g/endfield/blueprints/3kqozzuIZl",
+    "parts": {
+      "map01_lv001": [
+        "EFO01I3Ai0ouoA9965o08",
+        "EFO013o7U1u8u7aUo0579",
+        "EFO017i834UeU85u3O0Ai",
+        "EFO018Ie763o3e155UI73",
+        "EFO01u8UAaI3IU03eAoOU"
+      ],
+      "map01_lv002": [
+        "EFO0119457a6a4Ui534O7"
+      ]
+    },
+    "note": "Only Hub and Valley Pass have codes. Check the other sheets for uncoded support facilities.",
+    "date": "2026-12-11",
+    "outputs": {
+      "item_bottled_rec_hp_3": 15,
+      "item_quartz_enr": 15,
+      "item_quartz_enr_powder": 15,
+      "item_proc_battery_3": 6.2143
+    },
+    "inputs": {
+      "item_iron_ore": 917.1429,
+      "item_originium_ore": 411.4286,
+      "item_quartz_sand": 90
+    },
+    "power": 1970,
+    "size": null
+  },
+  {
+    "name": "Wuling 1.7 15x25 Drink 1",
+    "server": "Asia",
+    "author": "oc",
+    "source": "https://gameheads.gg/en/g/endfield/blueprints/Mq2K6oh0Aw",
+    "parts": {
+      "module": [
+        "EFO01O4a5o8467IU9oe4"
+      ]
+    },
+    "note": "Check inputs and placement in game.",
+    "date": "2026-12-11",
+    "outputs": {
+      "item_plant_grass_powder_1": 30,
+      "item_bottled_food_4": 6
+    },
+    "inputs": {
+      "item_iron_ore": 120,
+      "item_liquid_water": 60
+    },
+    "power": -200,
+    "size": [
+      15,
+      25
+    ]
+  },
+  {
+    "name": "【16×12】Cuprium 120/min",
+    "server": "Asia",
+    "author": "みじんこ",
+    "source": "https://gameheads.gg/en/g/endfield/blueprints/a4xD5KTbNx",
+    "parts": {
+      "module": [
+        "EFO018Ieoa633a108UI73"
+      ]
+    },
+    "note": "Check inputs and placement in game.",
+    "date": "2026-12-11",
+    "outputs": {
+      "item_copper_nugget": 120
+    },
+    "inputs": {
+      "item_copper_ore": 120,
+      "item_liquid_water": 120
+    },
+    "power": -225,
+    "size": [
+      16,
+      12
+    ]
+  },
+  {
+    "name": "Chubby Lung",
+    "server": "Asia",
+    "author": "관리자",
+    "source": "https://gameheads.gg/en/g/endfield/blueprints/WDxHF04gw1",
+    "parts": {
+      "module": [
+        "EFO018IeoI7ou21uOUI73"
+      ]
+    },
+    "note": "Check inputs and placement in game.",
+    "date": "2026-12-09",
+    "outputs": {},
+    "inputs": {},
+    "power": 0,
+    "size": [
+      22,
+      15
+    ]
+  },
+  {
+    "name": "Old Dam · array materials",
+    "server": "Americas/Europe",
+    "author": "kruo",
+    "source": "https://gameheads.gg/en/g/endfield/blueprints/c08wwcZTxK",
+    "parts": {
+      "map02_lv011": [
+        "EFO01A5ieOa302E449ieO",
+        "EFO01iOe7E0u9424272U4",
+        "EFO016i1aeoE8U794O83e",
+        "EFO0158OE376UIu68eIoe",
+        "EFO01iOe7E0u9424i72U4"
+      ]
+    },
+    "note": "Place NW, SW, NE, SE, then the corrected Xiragen section.",
+    "date": "2026-12-13",
+    "outputs": {
+      "item_copper_bright_cube": 60,
+      "item_xiranite_enr_heng": 60,
+      "item_copper_xiranite_hui": 30,
+      "item_copper_xiranite_ming": 30,
+      "item_copper_enr_heng": 12
+    },
+    "inputs": {
+      "item_copper_nugget": 222,
+      "item_xiranite_powder": 210,
+      "item_gas_xiranite": 114,
+      "item_originium_enr_powder": 60,
+      "item_filter_core": 30
+    },
+    "power": -585,
+    "size": null
+  },
+  {
+    "name": "Two-site trade network",
+    "server": "Asia",
+    "author": "ののたま",
+    "source": "https://gameheads.gg/en/g/endfield/blueprints/tpjXbDXJYe",
+    "parts": {
+      "map02_lv002": [
+        "EFO01ouiIAE2UA63U3IieO",
+        "EFO01E50OaAi1ao5263uIa",
+        "EFO016029Eo8OE7106O83e",
+        "EFO011946283E2U20a34O7",
+        "EFO01a65143u24A92Ioe5e",
+        "EFO0101Oa5uI45i18AE179",
+        "EFO01521467U96ua89eIoe"
+      ],
+      "map02_lv011": [
+        "EFO01A7uU3a083EIuo91eO",
+        "EFO01521467U96ua84eioe",
+        "EFO016029Eo8OE713uO83e",
+        "EFO01E50OaAi1ao5753uIa"
+      ]
+    },
+    "note": "Pipe water, acid and gas from outside. Requires both sites.",
+    "date": "2026-12-13",
+    "outputs": {
+      "item_copper_bright_cube": 60,
+      "item_xiranite_powder": 56.45,
+      "item_originium_enr_powder": 45.8,
+      "item_xiranite_enr_powder": 42,
+      "item_copper_xiranite_hui": 30,
+      "item_copper_xiranite_ming": 30,
+      "item_copper_enr2_cmpt": 12.6,
+      "item_copper_hui": 12,
+      "item_copper_ming": 12,
+      "item_copper_cmpt": 6,
+      "item_equip_script_4_3": 3,
+      "item_proc_battery_6": 2.21,
+      "item_copper_enr_cmpt": 1.2
+    },
+    "inputs": {
+      "item_liquid_water": 1326,
+      "item_copper_ore": 600,
+      "item_originium_ore": 360,
+      "item_gas_xiranite": 288,
+      "item_gas_inert": 39,
+      "item_liquid_acid": 30,
+      "item_copper_enr_heng": 6,
+      "item_xiranite_enr_heng": 6
+    },
+    "power": 1955,
+    "size": null
+  },
+  {
+    "name": "Sandleaf×3",
+    "server": "Asia",
+    "author": "Rendora",
+    "source": "https://gameheads.gg/en/g/endfield/blueprints/6KPGm0uNcR",
+    "parts": {
+      "module": [
+        "EFO01u8U3Ii2u60e1AoOU"
+      ]
+    },
+    "note": "Check inputs and placement in game.",
+    "date": "2026-12-06",
+    "outputs": {
+      "item_plant_moss_3": 90
+    },
+    "inputs": {},
+    "power": -155,
+    "size": [
+      20,
+      15
+    ]
+  },
+  {
+    "name": "Anti-clog power generation - 12/m HCWB edition, 2 Versions",
+    "server": "Asia",
+    "author": "Aリズ",
+    "source": "https://gameheads.gg/en/g/endfield/blueprints/EtdxItW0vk",
+    "parts": {
+      "module": [
+        "EFO01eAoiU0A6e49EoAi8"
+      ]
+    },
+    "note": "Check inputs and placement in game.",
+    "date": "2026-12-06",
+    "outputs": {},
+    "inputs": {
+      "item_proc_battery_6": 12
+    },
+    "power": 51400,
+    "size": [
+      23,
+      23
+    ]
+  },
+  {
+    "name": "Xiranite Production (Gas Use) 120/m",
+    "server": "Asia",
+    "author": "どりみら",
+    "source": "https://gameheads.gg/en/g/endfield/blueprints/9hvnSIijUD",
+    "parts": {
+      "module": [
+        "EFO01ouieoiEA36EUIieO"
+      ]
+    },
+    "note": "Check inputs and placement in game.",
+    "date": "2026-12-06",
+    "outputs": {
+      "item_xiranite_powder": 120
+    },
+    "inputs": {
+      "item_liquid_water": 180,
+      "item_gas_inert": 30
+    },
+    "power": -280,
+    "size": [
+      16,
+      28
+    ]
+  },
+  {
+    "name": "Cuprium ore + Heavy Xiranite",
+    "server": "Asia",
+    "author": "Nito Kuraragi",
+    "source": "https://gameheads.gg/en/g/endfield/blueprints/iuq1SdWZmS",
+    "parts": {
+      "module": [
+        "EFO017i89767aa559O0Ai"
+      ]
+    },
+    "note": "Check inputs and placement in game.",
+    "date": "2026-12-05",
+    "outputs": {
+      "item_copper_nugget": 24,
+      "item_xiranite_enr_powder": 6
+    },
+    "inputs": {
+      "item_xiranite_powder": 84,
+      "item_liquid_water": 42,
+      "item_copper_ore": 24
+    },
+    "power": -210,
+    "size": [
+      25,
+      20
+    ]
+  },
+  {
+    "name": "Phase 4 · Old Dam network",
+    "server": "Asia",
+    "author": "April",
+    "source": "https://gameheads.gg/en/g/endfield/blueprints/7y07A3Q2G-",
+    "parts": {
+      "map02_lv011": [
+        "EFO01u8U33687I05IAoOU",
+        "EFO0160299A0E17oUO83e",
+        "EFO013o7889oeuaoa0579",
+        "EFO017i8eeEioU515O0Ai"
+      ],
+      "map02_lv002": [
+        "EFO018Ieoo0Ii3151UI73",
+        "EFO017i8eeEioU5ueO0Ai"
+      ],
+      "map02_lv004": [
+        "EFO013o7889oeuaUi0579",
+        "EFO017i8eeEioU53UO0Ai"
+      ],
+      "map02_lv001": [
+        "EFO0160299A0E1791O83e",
+        "EFO01I3Auu13Uo92a5o08"
+      ],
+      "map02_lv007": [
+        "EFO013o7889oeuaEU0579",
+        "EFO01ouiIIauA8600IieO"
+      ]
+    },
+    "note": "Complete phase 4 first. Marker Stone pieces run top to bottom.",
+    "date": "2026-12-09",
+    "outputs": {
+      "item_liquid_sewage": 360,
+      "item_copper_bright_cube": 60,
+      "item_copper_xiranite_hui": 30,
+      "item_copper_xiranite_ming": 30
+    },
+    "inputs": {
+      "item_liquid_water": 1560,
+      "item_gas_xiranite": 960,
+      "item_copper_ore": 600,
+      "item_originium_ore": 600,
+      "item_gas_inert": 240,
+      "item_liquid_xiranite": 120,
+      "item_liquid_acid": 120,
+      "item_plant_moss_powder_3": 90,
+      "item_plant_moss_3": 60,
+      "item_iron_ore": 30,
+      "item_filter_core": 30,
+      "item_xiranite_powder": 30,
+      "item_copper_enr2_cmpt": 27,
+      "item_originium_enr_powder": 25,
+      "item_xiranite_enr_powder": 21,
+      "item_xiranite_enr_heng": 17.6229,
+      "item_proc_battery_4": 15,
+      "item_equip_script_4_3": 9
+    },
+    "power": -4300,
+    "size": null
+  },
+  {
+    "name": "Wuling integrated works",
+    "server": "Asia",
+    "author": "관리자",
+    "source": "https://gameheads.gg/en/g/endfield/blueprints/TeUGVCJWTC",
+    "parts": {
+      "map02_lv011": [
+        "EFO018IeoI7ou2108UI73",
+        "EFO017i8ei3eA6515O0Ai",
+        "EFO013o78oU8I4aoa0579"
+      ],
+      "map02_lv001": [
+        "EFO018Ie7o0uEe19UI73",
+        "EFO018Ie7o0uEe127UI73"
+      ],
+      "map02_lv007": [
+        "EFO01Ue3u782oAO237Oa8",
+        "EFO012O96E0ua486ueIOo"
+      ],
+      "map02_lv002": [
+        "EFO019aE20OU56e685uI2",
+        "EFO0160249EAO17U0O83e",
+        "EFO012O96E0ua486UeIOo",
+        "EFO01194562iEaUoE34O7",
+        "EFO019aE20OU56e6a5uI2",
+        "EFO01u8UA376eI0e7AoOU",
+        "EFO01521a46o9Ou9oeIoe",
+        "EFO014E6129I053U3Ea1A",
+        "EFO0101OEa5749i28E179"
+      ],
+      "map02_lv004": [
+        "EFO0101Oa1Ea6uiAIE179"
+      ]
+    },
+    "note": "Five linked areas. Check incoming water, ore and gas before starting.",
+    "date": "2026-12-05",
+    "outputs": {
+      "item_liquid_sewage": 360,
+      "item_copper_bright_cube": 60,
+      "item_plant_moss_powder_3": 60,
+      "item_gas_water": 30,
+      "item_copper_xiranite_hui": 30,
+      "item_copper_xiranite_ming": 30,
+      "item_Ingredient_flour_1": 30,
+      "item_Ingredient_oil_1": 30,
+      "item_Ingredient_paprika_1": 30,
+      "item_Ingredient_sugar_1": 30,
+      "item_plant_grass_powder_1": 30,
+      "item_plant_grass_powder_2": 30,
+      "item_ranch_fodder_2": 30,
+      "item_byproduct_potato_moss_1": 22.5,
+      "item_Ingredient_starch_1": 7.5,
+      "item_bottled_rec_hp_4": 6,
+      "item_equip_script_4_3": 6,
+      "item_proc_battery_6": 10.5,
+      "item_copper_enr2_cmpt": 12,
+      "item_xiranite_enr_powder": 36
+    },
+    "inputs": {
+      "item_liquid_water": 1200,
+      "item_copper_ore": 600,
+      "item_originium_ore": 600,
+      "item_gas_xiranite": 264,
+      "item_gas_inert": 54,
+      "item_iron_ore": 120,
+      "item_liquid_acid": 120,
+      "item_copper_enr_heng": 60,
+      "item_xiranite_powder": 480,
+      "item_byproduct_bean_1": 30,
+      "item_byproduct_potato_1": 30,
+      "item_corp_canolaflower_1": 30,
+      "item_corp_potato_1": 30,
+      "item_corp_sugarcane_1": 30,
+      "item_copper_nugget": 30,
+      "item_plant_sp_1": 30,
+      "item_plant_sp_2": 30,
+      "item_copper_enr2_cmpt": 6,
+      "item_proc_battery_6": 1.5,
+      "item_xiranite_enr_heng": 120,
+      "item_xiranite_enr_powder": 24
+    },
+    "power": 1610,
+    "size": null
+  },
+  {
+    "name": "Yazhen Syringe",
+    "server": "Asia",
+    "author": "관리자",
+    "source": "https://gameheads.gg/en/g/endfield/blueprints/SIsh0rw2EK",
+    "parts": {
+      "module": [
+        "EFO0101Oa1Ea6uiAIE179"
+      ]
+    },
+    "note": "Check inputs and placement in game.",
+    "date": "2026-12-04",
+    "outputs": {
+      "item_bottled_rec_hp_4": 6
+    },
+    "inputs": {
+      "item_iron_ore": 120,
+      "item_liquid_water": 45
+    },
+    "power": -200,
+    "size": [
+      12,
+      30
+    ]
+  },
+  {
+    "name": "Cuprium 4",
+    "server": "Asia",
+    "author": "관리자",
+    "source": "https://gameheads.gg/en/g/endfield/blueprints/zy1UB0VXQI",
+    "parts": {
+      "module": [
+        "EFO01O4a05827aI3U9oe4"
+      ]
+    },
+    "note": "Check inputs and placement in game.",
+    "date": "2026-12-04",
+    "outputs": {
+      "item_copper_nugget": 120
+    },
+    "inputs": {
+      "item_copper_ore": 120,
+      "item_liquid_water": 120
+    },
+    "power": -230,
+    "size": [
+      12,
+      17
+    ]
+  },
+  {
+    "name": "Hetonite",
+    "server": "Asia",
+    "author": "관리자",
+    "source": "https://gameheads.gg/en/g/endfield/blueprints/N7w3pLl0S0",
+    "parts": {
+      "module": [
+        "EFO01Ue3u72i63OEA7Oa8"
+      ]
+    },
+    "note": "Check inputs and placement in game.",
+    "date": "2026-12-04",
+    "outputs": {
+      "item_copper_enr": 30
+    },
+    "inputs": {
+      "item_copper_hui": 60,
+      "item_copper_ming": 60
+    },
+    "power": -50,
+    "size": [
+      15,
+      9
+    ]
+  },
+  {
+    "name": "Heavy Xiranite 4",
+    "server": "Asia",
+    "author": "관리자",
+    "source": "https://gameheads.gg/en/g/endfield/blueprints/6zWp-U-jAR",
+    "parts": {
+      "module": [
+        "EFO013o78oU8I4aE70579"
+      ]
+    },
+    "note": "Check inputs and placement in game.",
+    "date": "2026-12-04",
+    "outputs": {
+      "item_xiranite_enr_powder": 48
+    },
+    "inputs": {
+      "item_xiranite_hui": 120,
+      "item_xiranite_ming": 120
+    },
+    "power": -205,
+    "size": [
+      24,
+      11
+    ]
+  },
+  {
+    "name": "HC Wuling Battery",
+    "server": "Asia",
+    "author": "관리자",
+    "source": "https://gameheads.gg/en/g/endfield/blueprints/jDq6_wtI6V",
+    "parts": {
+      "module": [
+        "EFO017i8ei3eA6539O0Ai",
+        "EFO01u8U38A3o505IAoOU"
+      ]
+    },
+    "note": "Check inputs and placement in game.",
+    "date": "2026-12-07",
+    "outputs": {
+      "item_plant_moss_powder_3": 30,
+      "item_proc_battery_6": 12
+    },
+    "inputs": {
+      "item_originium_ore": 480,
+      "item_xiranite_enr_heng": 60
+    },
+    "power": -695,
+    "size": [
+      57,
+      20
+    ]
+  },
+  {
+    "name": "Lucidolite Energy Brick",
+    "server": "Asia",
+    "author": "관리자",
+    "source": "https://gameheads.gg/en/g/endfield/blueprints/7LmjL4utXN",
+    "parts": {
+      "module": [
+        "EFO0101Oa1Ea6uia8E179"
+      ]
+    },
+    "note": "Check inputs and placement in game.",
+    "date": "2026-12-04",
+    "outputs": {
+      "item_copper_bright_cube": 60
+    },
+    "inputs": {
+      "item_copper_bright_cmpt": 60,
+      "item_originium_enr_powder": 60
+    },
+    "power": -40,
+    "size": [
+      12,
+      10
+    ]
+  },
+  {
+    "name": "CuPKG Heavy IC",
+    "server": "Asia",
+    "author": "관리자",
+    "source": "https://gameheads.gg/en/g/endfield/blueprints/eyJESQYVKt",
+    "parts": {
+      "module": [
+        "EFO018IeoI7ou2106UI73"
+      ]
+    },
+    "note": "Check inputs and placement in game.",
+    "date": "2026-12-04",
+    "outputs": {
+      "item_copper_xiranite_hui": 30
+    },
+    "inputs": {
+      "item_copper_hui": 90,
+      "item_xiranite_hui": 30,
+      "item_xiranite_ming": 30
+    },
+    "power": -130,
+    "size": [
+      15,
+      11
+    ]
+  },
+  {
+    "name": "Wuling array production",
+    "server": "Americas/Europe",
+    "author": "JoelSunt",
+    "source": "https://gameheads.gg/en/g/endfield/blueprints/PDpDOfPF6V",
+    "parts": {
+      "map02_lv002": [
+        "EFO01u1ioa12Ao0eeAoOU",
+        "EFO01o083905e36E3iieO",
+        "EFO010U96AUBE6i16E179",
+        "EFO0136uI16EUia9a0579",
+        "EFO01ASieO56ieEe29ieO",
+        "EFO01IOe7EO1o72eU72U4"
+      ],
+      "map02_lv007": [
+        "EFO01ASieO56ieE249ieO",
+        "EFO01iOe7EO1o72o072U4"
+      ],
+      "map02_lv001": [
+        "EFO016i1aeiu4a7UiO83e",
+        "EFO01iao80a4i89a25o08",
+        "EFO01893u69O7u1AuUi73"
+      ],
+      "map02_lv004": [
+        "EFO0172UA4203A58EO0Ai",
+        "EFO01u1ioa12Ao0eEAoOU",
+        "EFO012I45oiU65869eiOo",
+        "EFO0158OE38iaEu9Aeioe",
+        "EFO01o083905e36EiiieO",
+        "EFO011ea07ei50Uo134O7",
+        "EFO01iao80a4i89au5o08"
+      ],
+      "map02_lv011": [
+        "EFO010U96AUBE6iAoE179",
+        "EFO0136uI16EUiaUu0579"
+      ]
+    },
+    "note": "Five linked areas. Supply the power deficit before starting the lines.",
+    "date": "2026-12-08",
+    "outputs": {
+      "item_liquid_sewage": 480,
+      "item_copper_bright_cube": 60,
+      "item_copper_xiranite_hui": 30,
+      "item_copper_xiranite_ming": 30,
+      "item_copper_nugget": 30,
+      "item_plant_grass_2": 30,
+      "item_plant_moss_3": 20,
+      "item_bottled_rec_hp_5": 12,
+      "item_xiranite_enr_powder": 12,
+      "item_proc_battery_5": 12,
+      "item_equip_script_4_3": 6
+    },
+    "inputs": {
+      "item_liquid_water": 1590,
+      "item_copper_ore": 600,
+      "item_originium_ore": 600,
+      "item_gas_xiranite": 186,
+      "item_gas_inert": 120,
+      "item_iron_ore": 60,
+      "item_liquid_acid": 30,
+      "item_copper_enr": 15
+    },
+    "power": -4590,
+    "size": null
+  },
+  {
+    "name": "CuPKG Luminarite Component",
+    "server": "Asia",
+    "author": "관리자",
+    "source": "https://gameheads.gg/en/g/endfield/blueprints/5ofnADIHKN",
+    "parts": {
+      "module": [
+        "EFO01u8UA36o4U02AoOU"
+      ]
+    },
+    "note": "Check inputs and placement in game.",
+    "date": "2026-12-03",
+    "outputs": {
+      "item_copper_xiranite_ming": 30
+    },
+    "inputs": {
+      "item_copper_ming": 60,
+      "item_xiranite_ming": 30
+    },
+    "power": -60,
+    "size": [
+      9,
+      11
+    ]
+  },
+  {
+    "name": "Xircon 30/min + Cuprium 30/min",
+    "server": "Asia",
+    "author": "アルシオン",
+    "source": "https://gameheads.gg/en/g/endfield/blueprints/dSftJ8k_-G",
+    "parts": {
+      "module": [
+        "EFO01E50I26AAOoI839Ia"
+      ]
+    },
+    "note": "Check inputs and placement in game.",
+    "date": "2026-12-07",
+    "outputs": {
+      "item_copper_nugget": 30,
+      "item_xiranite_poly": 30
+    },
+    "inputs": {
+      "item_liquid_water": 90,
+      "item_xiranite_powder": 60,
+      "item_copper_ore": 30,
+      "item_iron_powder": 30
+    },
+    "power": -315,
+    "size": [
+      13,
+      19
+    ]
+  },
+  {
+    "name": "Xircon 30/min + Cuprium 30/min",
+    "server": "Americas/Europe",
+    "author": "アルシオン",
+    "source": "https://gameheads.gg/en/g/endfield/blueprints/dSftJ8k_-G",
+    "parts": {
+      "module": [
+        "EFO01a709O25auA9Ooe5e"
+      ]
+    },
+    "note": "Check inputs and placement in game.",
+    "date": "2026-12-07",
+    "outputs": {
+      "item_copper_nugget": 30,
+      "item_xiranite_poly": 30
+    },
+    "inputs": {
+      "item_liquid_water": 90,
+      "item_xiranite_powder": 60,
+      "item_copper_ore": 30,
+      "item_iron_powder": 30
+    },
+    "power": -315,
+    "size": [
+      13,
+      19
+    ]
+  },
+  {
+    "name": "Cuprium 120/m 12×12 tiles",
+    "server": "Asia",
+    "author": "TAQmix",
+    "source": "https://gameheads.gg/en/g/endfield/blueprints/7qOydni5LH",
+    "parts": {
+      "module": [
+        "EFO01Ue3608A51O5U7Oa8"
+      ]
+    },
+    "note": "Check inputs and placement in game.",
+    "date": "2026-11-27",
+    "outputs": {
+      "item_copper_nugget": 120,
+      "item_liquid_sewage": 120
+    },
+    "inputs": {
+      "item_copper_ore": 120,
+      "item_liquid_water": 120
+    },
+    "power": -30,
+    "size": [
+      12,
+      12
+    ]
+  },
+  {
+    "name": "Sandleaf",
+    "server": "Asia",
+    "author": "きうきう",
+    "source": "https://gameheads.gg/en/g/endfield/blueprints/EupwNvDiCv",
+    "parts": {
+      "module": [
+        "EFO01521e57O39uOeIoe"
+      ]
+    },
+    "note": "Check inputs and placement in game.",
+    "date": "2026-07-27",
+    "outputs": {
+      "item_plant_moss_3": 30
+    },
+    "inputs": {},
+    "power": -55,
+    "size": [
+      15,
+      9
+    ]
+  },
+  {
+    "name": "Buck Capsule [A](6/m)",
+    "server": "Asia",
+    "author": "どりみら",
+    "source": "https://gameheads.gg/en/g/endfield/blueprints/_GcimSMxvm",
+    "parts": {
+      "module": [
+        "EFO0101OE0Ou56i29E179"
+      ]
+    },
+    "note": "Check inputs and placement in game.",
+    "date": "2026-12-01",
+    "outputs": {
+      "item_bottled_rec_hp_3": 6
+    },
+    "inputs": {
+      "item_iron_ore": 240
+    },
+    "power": -665,
+    "size": [
+      30,
+      44
+    ]
+  },
+  {
+    "name": "Cryston Component (６/m)",
+    "server": "Asia",
+    "author": "どりみら",
+    "source": "https://gameheads.gg/en/g/endfield/blueprints/dTc-ZTmyKK",
+    "parts": {
+      "module": [
+        "EFO017i83786oA556O0Ai"
+      ]
+    },
+    "note": "Check inputs and placement in game.",
+    "date": "2026-11-30",
+    "outputs": {
+      "item_equip_script_3": 6
+    },
+    "inputs": {
+      "item_originium_ore": 120,
+      "item_quartz_sand": 120
+    },
+    "power": -425,
+    "size": [
+      29,
+      28
+    ]
+  },
+  {
+    "name": "HC Valley Battery without moving the Protocol Automation-Core (PAC)",
+    "server": "Asia",
+    "author": "yuz",
+    "source": "https://gameheads.gg/en/g/endfield/blueprints/EtjercA4jZ",
+    "parts": {
+      "module": [
+        "EFO01a65O4eIEUA9Ioe5e"
+      ]
+    },
+    "note": "Check inputs and placement in game.",
+    "date": "2026-08-21",
+    "outputs": {
+      "item_proc_battery_3": 6
+    },
+    "inputs": {
+      "item_originium_ore": 180,
+      "item_iron_ore": 120
+    },
+    "power": -495,
+    "size": [
+      40,
+      40
+    ]
+  },
+  {
+    "name": "Yazhen Syringe [C]",
+    "server": "Asia",
+    "author": "きうきう",
+    "source": "https://gameheads.gg/en/g/endfield/blueprints/4VtP6KKDEU",
+    "parts": {
+      "module": [
+        "EFO012O9A2i4oa8IeIOo"
+      ]
+    },
+    "note": "Check inputs and placement in game.",
+    "date": "2026-07-28",
+    "outputs": {
+      "item_bottled_rec_hp_4": 6
+    },
+    "inputs": {
+      "item_iron_ore": 120,
+      "item_liquid_water": 45
+    },
+    "power": -200,
+    "size": [
+      12,
+      28
+    ]
+  },
+  {
+    "name": "Liquid Xiranite",
+    "server": "Asia",
+    "author": "きうきう",
+    "source": "https://gameheads.gg/en/g/endfield/blueprints/wHsWLYhvTF",
+    "parts": {
+      "module": [
+        "EFO01194o18a7EUoE34O7"
+      ]
+    },
+    "note": "Check inputs and placement in game.",
+    "date": "2026-07-27",
+    "outputs": {
+      "item_liquid_xiranite": 30
+    },
+    "inputs": {
+      "item_liquid_water": 30,
+      "item_xiranite_powder": 30
+    },
+    "power": -50,
+    "size": [
+      6,
+      10
+    ]
+  },
+  {
+    "name": "SC Valley Battery M",
+    "server": "Asia",
+    "author": "きうきう",
+    "source": "https://gameheads.gg/en/g/endfield/blueprints/CxiHY2rJsK",
+    "parts": {
+      "module": [
+        "EFO017i8976U4I53O0Ai"
+      ]
+    },
+    "note": "Check inputs and placement in game.",
+    "date": "2026-07-27",
+    "outputs": {
+      "item_proc_battery_2": 6
+    },
+    "inputs": {
+      "item_originium_ore": 90,
+      "item_iron_ore": 60
+    },
+    "power": 1165,
+    "size": [
+      15,
+      15
+    ]
+  },
+  {
+    "name": "Dense Originium Powder",
+    "server": "Asia",
+    "author": "きうきう",
+    "source": "https://gameheads.gg/en/g/endfield/blueprints/pdRfk_6VKM",
+    "parts": {
+      "module": [
+        "EFO012O9A2i4oa85ieIOo"
+      ]
+    },
+    "note": "Check inputs and placement in game.",
+    "date": "2026-07-27",
+    "outputs": {
+      "item_originium_enr_powder": 90
+    },
+    "inputs": {
+      "item_originium_ore": 180
+    },
+    "power": -240,
+    "size": [
+      19,
+      22
+    ]
+  },
+  {
+    "name": "Separator Core",
+    "server": "Asia",
+    "author": "きうきう",
+    "source": "https://gameheads.gg/en/g/endfield/blueprints/JV_t8hQ8yr",
+    "parts": {
+      "module": [
+        "EFO014E6i4e5803U3Ea1A"
+      ]
+    },
+    "note": "Check inputs and placement in game.",
+    "date": "2026-07-27",
+    "outputs": {
+      "item_filter_core": 60
+    },
+    "inputs": {
+      "item_copper_jar": 30,
+      "item_xiranite_powder": 30
+    },
+    "power": -25,
+    "size": [
+      6,
+      9
+    ]
+  },
+  {
+    "name": "Cuprium Canister",
+    "server": "Asia",
+    "author": "きうきう",
+    "source": "https://gameheads.gg/en/g/endfield/blueprints/78KDmnXc7g",
+    "parts": {
+      "module": [
+        "EFO012O9A2i4oa861eUOo"
+      ]
+    },
+    "note": "Check inputs and placement in game.",
+    "date": "2026-07-27",
+    "outputs": {
+      "item_copper_jar": 30
+    },
+    "inputs": {
+      "item_copper_nugget": 60,
+      "item_gas_inert": 30
+    },
+    "power": -15,
+    "size": [
+      9,
+      6
+    ]
+  },
+  {
+    "name": "Pyrrolite Part & Pyrrolite Component",
+    "server": "Asia",
+    "author": "きうきう",
+    "source": "https://gameheads.gg/en/g/endfield/blueprints/afT6sY4-mj",
+    "parts": {
+      "module": [
+        "EFO012O9A2i4oa86UeIOo"
+      ]
+    },
+    "note": "Check inputs and placement in game.",
+    "date": "2026-07-27",
+    "outputs": {
+      "item_copper_enr2_cmpt": 3,
+      "item_equip_script_4_3": 3
+    },
+    "inputs": {
+      "item_copper_enr2": 30,
+      "item_xiranite_enr_powder": 6
+    },
+    "power": -40,
+    "size": [
+      6,
+      15
+    ]
+  },
+  {
+    "name": "Pyrrolite60/min (with Acridgen30/min production line)",
+    "server": "Asia",
+    "author": "アルシオン",
+    "source": "https://gameheads.gg/en/g/endfield/blueprints/lv2qZ3AmiB",
+    "parts": {
+      "module": [
+        "EFO01O4auE9UU5I869oe4"
+      ]
+    },
+    "note": "Check inputs and placement in game.",
+    "date": "2026-07-26",
+    "outputs": {
+      "item_copper_enr2": 60
+    },
+    "inputs": {
+      "item_copper_nugget": 240,
+      "item_gas_xiranite": 180,
+      "item_filter_core": 60,
+      "item_liquid_water": 30,
+      "item_xiranite_powder": 30,
+      "item_gas_inert": 6,
+      "item_liquid_acid": 6
+    },
+    "power": -605,
+    "size": [
+      23,
+      42
+    ]
+  },
+  {
+    "name": "Xircon",
+    "server": "Asia",
+    "author": "きうきう",
+    "source": "https://gameheads.gg/en/g/endfield/blueprints/gHUJa8uY1K",
+    "parts": {
+      "module": [
+        "EFO012O9A2i4oa85AeIOo"
+      ]
+    },
+    "note": "Check inputs and placement in game.",
+    "date": "2026-07-25",
+    "outputs": {
+      "item_xiranite_poly": 30
+    },
+    "inputs": {
+      "item_liquid_water": 60,
+      "item_xiranite_powder": 60,
+      "item_iron_ore": 30,
+      "item_liquid_sewage": 30
+    },
+    "power": -360,
+    "size": [
+      14,
+      23
+    ]
+  },
+  {
+    "name": "LC Valley Battery",
+    "server": "Asia",
+    "author": "きうきう",
+    "source": "https://gameheads.gg/en/g/endfield/blueprints/dJKqP87qIL",
+    "parts": {
+      "module": [
+        "EFO01521e57O39u1eioe"
+      ]
+    },
+    "note": "Check inputs and placement in game.",
+    "date": "2026-07-25",
+    "outputs": {
+      "item_proc_battery_1": 6
+    },
+    "inputs": {
+      "item_originium_ore": 60,
+      "item_quartz_sand": 30
+    },
+    "power": -60,
+    "size": [
+      13,
+      9
+    ]
+  },
+  {
+    "name": "Xiranite 3 50×25",
+    "server": "Americas/Europe",
+    "author": "amf",
+    "source": "https://gameheads.gg/en/g/endfield/blueprints/ZFuWsKhc0e",
+    "parts": {
+      "module": [
+        "EFO011ea05E413UI34O7"
+      ]
+    },
+    "note": "Check inputs and placement in game.",
+    "date": "2026-07-18",
+    "outputs": {
+      "item_xiranite_powder": 90
+    },
+    "inputs": {
+      "item_liquid_water": 180
+    },
+    "power": -730,
+    "size": [
+      50,
+      25
+    ]
+  }
+]

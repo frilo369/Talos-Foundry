@@ -1,0 +1,17 @@
+.sb-review{min-width:0;overflow-wrap:anywhere}
+.sb-review .panel,.sb-empty{padding:16px 20px;margin-bottom:14px}
+.sb-review h2{margin:0}
+.sb-review progress{display:block;width:100%;height:8px;accent-color:var(--signal)}
+.sb-review summary{cursor:pointer;color:#abe9ce;padding:8px 0}
+.sb-review label{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:7px 0;color:var(--muted)}
+.sb-review select{flex:1 1 200px;max-width:100%;min-width:0;border:1px solid var(--frame);background:#142528;padding:8px;color:#eef2f1;font:inherit;text-overflow:ellipsis}
+.sb-table{overflow-x:auto}
+.sb-table table{border-collapse:collapse;width:100%;font-size:14px;table-layout:fixed}
+.sb-table th,.sb-table td{padding:9px 5px;border-bottom:1px solid var(--line);text-align:right}
+.sb-table th:first-child{text-align:left;width:29%}
+.sb-table thead{color:var(--muted);background:#10191b}
+.sb-table td{font-variant-numeric:tabular-nums}
+.sb-table td:last-child{color:var(--signal);background:#253232}
+.sb-review button{max-width:100%;white-space:normal}
+.sg-layout aside button{overflow-wrap:anywhere}
+.sb-review input[type=number]{max-width:100%;background:#142528;color:inherit;font:inherit;border:1px solid var(--frame);padding:8px;border-radius:4px}

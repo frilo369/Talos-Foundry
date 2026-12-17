@@ -1,0 +1,13 @@
+.restore-preview{background:var(--panel);color:inherit;border:1px solid var(--frame);border-top:3px solid var(--signal);width:min(550px,90vw);max-height:85vh;padding:24px;overflow-wrap:anywhere}
+.restore-preview::backdrop{background:#02090bd9}
+.restore-preview h2{margin:10px 0}
+.restore-preview p{color:var(--muted);line-height:1.4}
+.restore-preview strong{color:#fff}
+.restore-preview table{width:100%;border-collapse:collapse}
+.restore-preview th,.restore-preview td{text-align:right;padding:8px;border-bottom:1px solid var(--line)}
+.restore-preview th:first-child{text-align:left}
+.restore-preview td:last-child{color:#abe9ce}
+.restore-preview summary{cursor:pointer;margin-top:14px;color:#abe9ce}
+.restore-preview details{max-height:145px;overflow:auto}
+.restore-preview .card-actions{justify-content:flex-end}
+.restore-preview .restore-loss{padding:9px 12px;color:#ffc893;border-left:3px solid currentColor;background:#372a20}
